@@ -1,8 +1,11 @@
+# Routine Dependabot version-update PRs are disabled for ISO change-control noise reduction.
+# Dependabot security updates/auto-triage remain the vulnerability remediation path.
 version: 2
 updates:
   - package-ecosystem: "pip"
     directory: "/"
     target-branch: "main"
+    open-pull-requests-limit: 0
     schedule:
       interval: "weekly"
     groups:
@@ -13,6 +16,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     target-branch: "main"
+    open-pull-requests-limit: 0
     schedule:
       interval: "weekly"
     groups:
